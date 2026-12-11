@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"///","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/","dg-note-properties":{}}
 ---
 
 This note has an inline tag, and no tags in frontmatter.
