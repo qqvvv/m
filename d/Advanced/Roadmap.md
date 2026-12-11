@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/r/e/d/advanced/roadmap/"}
+{"dg-publish":true,"permalink":"/adv/roadmap/"}
 ---
 # anban
 This plugin is under active development. Upcoming features are tracked in the following Kanban board on GitHub:
