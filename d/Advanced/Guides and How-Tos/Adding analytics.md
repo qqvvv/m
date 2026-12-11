@@ -1,5 +1,5 @@
 ---
-{"dg-publish":false,"permalink":"/custom/","dg-note-properties":{}}
+{,"permalink":"/guides-and-how-tos/",}
 ---
 
 ## Vercel

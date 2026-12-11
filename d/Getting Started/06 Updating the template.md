@@ -1,5 +1,5 @@
 ---
-{"permalink":"/r/"}
+{"dg-publish":true,"permalink":"https://6cc.github.io/","dg-note-properties":{}}
 ---
 
 
