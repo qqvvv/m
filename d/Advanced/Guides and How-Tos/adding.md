@@ -1,1 +1,4 @@
-# analytics
+---
+{,"permalink":"/analytics/",}
+---
+analytics
